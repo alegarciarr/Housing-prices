@@ -5,12 +5,6 @@
   Análisis estadístico y modelos predictivos en R sobre 1.458 ventas reales (2006-2010)
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/R-%E2%89%A54.1-276DC3?logo=r&logoColor=white" alt="R">
-  <img src="https://img.shields.io/badge/modelos-11-2C7BB6" alt="11 modelos">
-  <img src="https://img.shields.io/badge/error%20medio-7.9%25-1A9641" alt="Error medio 7,9 %">
-  <img src="https://img.shields.io/badge/datos-Kaggle-20BEFF?logo=kaggle&logoColor=white" alt="Kaggle">
-</p>
 
 <table>
 <tr>
