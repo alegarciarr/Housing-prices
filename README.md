@@ -235,4 +235,4 @@ Housing-prices/
 
 ---
 
-<sub>Proyecto académico · Grado en Matemáticas y Ciencia de Datos · Universidad Complutense de Madrid</sub>
+<sub>Proyecto académico · Alejandro García Arredondo · Grado en Matemáticas y Ciencia de Datos · Universidad Complutense de Madrid</sub>
